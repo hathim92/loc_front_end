@@ -1,0 +1,200 @@
+<header class="header">
+  <div class="container header-content">
+    <div class="logo">
+      <img src="/logo/logo-image.jpg" alt="LOC Square Logo" class="logo-img">
+      <span class="logo-text">LOC Square</span>
+    </div>
+    <nav class="desktop-nav">
+      <ul>
+        <li><a (click)="scrollTo('home')">Home</a></li>
+        <li><a (click)="scrollTo('category')">Category</a></li>
+        <li><a (click)="scrollTo('contact')">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="mobile-menu-btn" (click)="toggleMenu()">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu-overlay" [class.open]="isMenuOpen()" (click)="toggleMenu()"></div>
+<div class="mobile-menu" [class.open]="isMenuOpen()">
+  <button class="close-btn" (click)="toggleMenu()">&times;</button>
+  <nav>
+    <ul>
+      <li><a (click)="scrollTo('home')">Home</a></li>
+      <li><a (click)="scrollTo('category')">Category</a></li>
+      <li><a (click)="scrollTo('contact')">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main>
+  <section id="home" class="hero-section">
+    <div class="banner">
+      <!-- Placeholder for banner image -->
+      <img src="/banner/banner.jpg" alt="Delicious Food Banner" class="banner-img">
+      <div class="banner-content">
+        <h1>Welcome to LOC Square</h1>
+        <p>Love On Cream and Chicken</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="category" class="category-section">
+    <div class="container">
+      <h2>Our Categories</h2>
+      <div class="category-grid">
+        <!-- 6 Category Items -->
+        <div class="category-card">
+          <img src="/category/crispy-chicken.jpg" alt="Category 1">
+          <div class="category-info">
+            <h3>Crispy Chicken</h3>
+            <p>Golden fried perfection.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="/category/creamy-pasta.jpg" alt="Category 2">
+          <div class="category-info">
+            <h3>Creamy Pasta</h3>
+            <p>Rich and savory sauces.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="/category/juicy-burgers.jpg" alt="Category 3">
+          <div class="category-info">
+            <h3>Juicy Burgers</h3>
+            <p>Flavor packed in every bite.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="/category/fresh-salads.jpg" alt="Category 4">
+          <div class="category-info">
+            <h3>Fresh Salads</h3>
+            <p>Healthy and refreshing.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="/category/sweet-desserts.jpg" alt="Category 5">
+          <div class="category-info">
+            <h3>Sweet Desserts</h3>
+            <p>A perfect ending.</p>
+          </div>
+        </div>
+        <div class="category-card">
+          <img src="/category/refreshing-drinks.jpg" alt="Category 6">
+          <div class="category-info">
+            <h3>Refreshing Drinks</h3>
+            <p>Cool down with our beverages.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-choose" class="why-choose-section">
+    <div class="container">
+      <h2>Why Choose Us?</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>Premium Quality</h3>
+          <p>We use only the finest ingredients.</p>
+        </div>
+        <div class="feature">
+          <h3>Fast Delivery</h3>
+          <p>Hot and fresh to your doorstep.</p>
+        </div>
+        <div class="feature">
+          <h3>Best Prices</h3>
+          <p>Affordable meals for everyone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210 (dummy)</a>
+          </p>
+          <p class="contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <strong>Email:</strong> <a href="mailto:contact@locsquare.com">contact@locsquare.com (dummy)</a>
+          </p>
+          <div class="socials">
+            <a href="https://www.instagram.com/love.on.cream.and.chicken" target="_blank" class="instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              @love.on.cream.and.chicken
+            </a>
+            <!-- <a href="https://facebook.com/dummy" target="_blank" class="facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+              /dummy
+            </a> -->
+          </div><br>
+          <div class="contact-item" style="align-items: flex-start;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon"
+              style="margin-top: 4px;">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <div>
+              <strong>Address:</strong>
+              <p style="margin: 5px 0 0 0; line-height: 1.6; color: #555;">
+                No. 8B, Ground Floor,<br>
+                Bharathi Salai (Pycrafs Road),<br>
+                Triplicane, Chennai - 610001,<br>
+                Tamil Nadu.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.685370617325!2d80.275!3d13.055!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52662c12345678%3A0x123456789abcdef!2sBharathi%20Salai%2C%20Triplicane%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-content">
+    <div class="footer-logo">
+      <img src="/logo/logo-image.jpg" alt="Logo" class="logo-small">
+      <span>LOC Square - IRFAN AHAMED J</span>
+    </div>
+    <div class="quick-links">
+      <a (click)="scrollTo('home')">Home</a>
+      <a (click)="scrollTo('category')">Category</a>
+      <a (click)="scrollTo('contact')">Contact</a>
+    </div>
+    <p>&copy; 2026 LOC Square. All rights reserved.</p>
+  </div>
+</footer>
