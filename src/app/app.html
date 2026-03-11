@@ -6,6 +6,9 @@
     <nav class="desktop-nav">
       <ul>
         <li><a (click)="scrollTo('home')">Home</a></li>
+        <li><a (click)="scrollTo('our-story')">Our Story</a></li>
+        <li><a (click)="scrollTo('gallery')">Gallery</a></li>
+        <li><a (click)="scrollTo('our-menu')">Our Menu</a></li>
         <li><a (click)="scrollTo('category')">Category</a></li>
         <li><a (click)="scrollTo('contact')">Contact</a></li>
       </ul>
@@ -24,6 +27,9 @@
   <nav>
     <ul>
       <li><a (click)="scrollTo('home')">Home</a></li>
+      <li><a (click)="scrollTo('our-story')">Our Story</a></li>
+      <li><a (click)="scrollTo('gallery')">Gallery</a></li>
+      <li><a (click)="scrollTo('our-menu')">Our Menu</a></li>
       <li><a (click)="scrollTo('category')">Category</a></li>
       <li><a (click)="scrollTo('contact')">Contact</a></li>
     </ul>
@@ -31,9 +37,9 @@
 </div>
 
 <main>
+  <!-- Hero / Home Section -->
   <section id="home" class="hero-section">
     <div class="banner">
-      <!-- Placeholder for banner image -->
       <img src="/banner/banner.jpg" alt="Delicious Food Banner" class="banner-img">
       <div class="banner-content">
         <h1>Welcome to LOC Square</h1>
@@ -42,48 +48,351 @@
     </div>
   </section>
 
+  <!-- Section 01: Our Story -->
+  <section id="our-story" class="numbered-section our-story-section">
+    <div class="container">
+      <div class="section-row">
+        <div class="section-label-block">
+          <span class="section-number">01</span>
+          <div class="section-title-box">
+            <h2>OUR STORY</h2>
+            <span class="section-subtitle">Then &amp; Now</span>
+          </div>
+          <div class="section-icon">
+            <!-- Book icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="section-content">
+          <p>
+            LOC Square has been about experiences — the good, the better and the best. Our vision for the brand is to
+            be a cherished memory when you recall the time spent enjoying our food. A bistro that doesn't just cater
+            to cravings but also to your health and well-being. Juicy chicken, creamy sauces and in-house spice blends
+            like never before, crafted all the way to perfection. Serving light, guilt-free food has been our focus
+            since day one.
+          </p>
+          <a class="read-more-btn" (click)="scrollTo('contact')">
+            READ MORE
+            <span class="arrow-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 02: Your Story -->
+  <section id="your-story" class="numbered-section your-story-section">
+    <div class="container">
+      <div class="section-row">
+        <div class="section-content your-story-content">
+          <p>
+            We love seeing our food through your eyes! Share your LOC Square moments with us — the laughter, the
+            bites, the memories. Tag us and become a part of the LOC Square family. Every post tells a story, and we
+            want yours to be in ours.
+          </p>
+          <div class="handle-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <a href="https://www.instagram.com/love.on.cream.and.chicken" target="_blank">
+              &#64;love.on.cream.and.chicken
+            </a>
+          </div>
+          <div class="handle-tag">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 2H3v16h5v4l4-4h5l4-4V2zm-11 9V7m4 4V7">
+              </path>
+            </svg>
+            <span class="hashtag-text">#LOCSquare</span>
+          </div>
+        </div>
+        <div class="section-label-block">
+          <div class="section-title-box">
+            <h2>YOUR STORY</h2>
+            <span class="section-subtitle">Post with #LOCSquare</span>
+          </div>
+          <div class="section-icon">
+            <!-- Camera icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z">
+              </path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+          </div>
+          <span class="section-number">02</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 04: Our Gallery -->
+  <section id="gallery" class="numbered-section gallery-section">
+    <div class="container">
+      <div class="gallery-header">
+        <span class="section-number gallery-num">03</span>
+        <div class="section-title-box">
+          <h2>OUR GALLERY</h2>
+          <span class="section-subtitle">Moments &amp; Memories</span>
+        </div>
+        <div class="section-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+            <polyline points="21 15 16 10 5 21"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="photo-masonry">
+        <!-- Row 1: 4 col layout -->
+        <div class="photo-item photo-tall">
+          <img src="/gallery/g1.jpg" alt="LOC Square Burger" loading="lazy">
+          <div class="photo-overlay"><span>LOC Square Burger</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g2.jpg" alt="Menu Board" loading="lazy">
+          <div class="photo-overlay"><span>Our Menu</span></div>
+        </div>
+        <div class="photo-item photo-tall photo-wide">
+          <img src="/gallery/g3.jpg" alt="Crispy Sliders" loading="lazy">
+          <div class="photo-overlay"><span>Crispy Sliders</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g4.jpg" alt="Cheesy Bowl" loading="lazy">
+          <div class="photo-overlay"><span>Cheesy Bowl</span></div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="photo-item photo-wide">
+          <img src="/gallery/g5.jpg" alt="Food Box Combo" loading="lazy">
+          <div class="photo-overlay"><span>Combo Platter</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g6.jpg" alt="Fried Chicken Bites" loading="lazy">
+          <div class="photo-overlay"><span>Chicken Bites</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g7.jpg" alt="Interior" loading="lazy">
+          <div class="photo-overlay"><span>Our Cafe</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g8.jpg" alt="Loaded Shake" loading="lazy">
+          <div class="photo-overlay"><span>Signature Shake</span></div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="photo-item">
+          <img src="/gallery/g9.jpg" alt="LOC Crown Logo" loading="lazy">
+          <div class="photo-overlay"><span>Our Logo</span></div>
+        </div>
+        <div class="photo-item photo-tall">
+          <img src="/gallery/g10.jpg" alt="LOC Signage" loading="lazy">
+          <div class="photo-overlay"><span>LOC Square Sign</span></div>
+        </div>
+        <div class="photo-item">
+          <img src="/gallery/g11.jpg" alt="Crispy Chicken Burger" loading="lazy">
+          <div class="photo-overlay"><span>Crispy Chicken</span></div>
+        </div>
+        <div class="photo-item photo-wide">
+          <img src="/gallery/g12.jpg" alt="Chicken Sliders" loading="lazy">
+          <div class="photo-overlay"><span>Chicken Sliders</span></div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="photo-item">
+          <img src="/gallery/g13.jpg" alt="Creamy Pasta Bowl" loading="lazy">
+          <div class="photo-overlay"><span>Creamy Pasta</span></div>
+        </div>
+        <div class="photo-item photo-wide">
+          <img src="/gallery/g14.jpg" alt="Loaded Milkshake" loading="lazy">
+          <div class="photo-overlay"><span>Loaded Shake</span></div>
+        </div>
+
+
+      </div>
+
+      <!-- View More link -->
+      <div class="gallery-cta">
+        <a href="https://www.instagram.com/love.on.cream.and.chicken" target="_blank" class="read-more-btn">
+          VIEW MORE ON INSTAGRAM
+          <span class="arrow-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 05: Our Menu -->
+  <section id="our-menu" class="numbered-section our-menu-section">
+    <div class="container">
+      <div class="menu-header">
+        <div class="section-title-box">
+          <h2>OUR MENU</h2>
+          <span class="section-subtitle">What's in store for you</span>
+        </div>
+        <div class="section-icon">
+          <!-- Chicken / food icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+            <line x1="6" y1="1" x2="6" y2="4"></line>
+            <line x1="10" y1="1" x2="10" y2="4"></line>
+            <line x1="14" y1="1" x2="14" y2="4"></line>
+          </svg>
+        </div>
+        <span class="section-number menu-number">04</span>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Crispy Chicken -->
+        <div class="menu-card">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path
+                d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32">
+              </path>
+            </svg>
+          </div>
+          <h3>CRISPY CHICKEN</h3>
+          <p>Golden fried perfection — our chicken is crispy outside, juicy inside, every single bite.</p>
+        </div>
+
+        <!-- Creamy Pasta -->
+        <div class="menu-card">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 11l19-9-9 19-2-8-8-2z"></path>
+            </svg>
+          </div>
+          <h3>CREAMY PASTA</h3>
+          <p>Rich, velvety sauces tossed with perfectly cooked pasta — comfort food redefined.</p>
+        </div>
+
+        <!-- Salads -->
+        <div class="menu-card menu-card-highlight">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+              </path>
+            </svg>
+          </div>
+          <h3>FRESH SALADS</h3>
+          <p>From bold toppings to house dressings, our salads bring the zing and freshness!</p>
+        </div>
+
+        <!-- Small Plates -->
+        <div class="menu-card">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 2l2 2m4-2l-2 2M8 7H3a2 2 0 0 0-2 2v2h18V9a2 2 0 0 0-2-2H8z"></path>
+              <rect x="1" y="13" width="22" height="2" rx="1"></rect>
+              <path d="M16 17l2 5H6l2-5"></path>
+            </svg>
+          </div>
+          <h3>SMALL PLATES</h3>
+          <p>Tried, tested, and tasty — our starters are the perfect kickoff to your meal!</p>
+        </div>
+
+        <!-- Drinks & Shakes -->
+        <div class="menu-card">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 2h8l1 10H7L8 2z"></path>
+              <path d="M7 12c0 5 1 8 5 8s5-3 5-8"></path>
+              <path d="M10 7h4"></path>
+            </svg>
+          </div>
+          <h3>DRINKS &amp; SHAKES</h3>
+          <p>No meal's complete without one — sip or shake up our signature drinks!</p>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-card">
+          <div class="menu-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"></path>
+              <path d="M12 8v4l3 3"></path>
+            </svg>
+          </div>
+          <h3>DESSERTS</h3>
+          <p>Churned, swirled, and sprinkled — our desserts are made for your sweetest cravings!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Section -->
   <section id="category" class="category-section">
     <div class="container">
       <h2>Our Categories</h2>
       <div class="category-grid">
-        <!-- 6 Category Items -->
         <div class="category-card">
-          <img src="/category/crispy-chicken.jpg" alt="Category 1">
+          <img src="/category/crispy-chicken.jpg" alt="Crispy Chicken">
           <div class="category-info">
             <h3>Crispy Chicken</h3>
             <p>Golden fried perfection.</p>
           </div>
         </div>
         <div class="category-card">
-          <img src="/category/creamy-pasta.jpg" alt="Category 2">
+          <img src="/category/creamy-pasta.jpg" alt="Creamy Pasta">
           <div class="category-info">
             <h3>Creamy Pasta</h3>
             <p>Rich and savory sauces.</p>
           </div>
         </div>
         <div class="category-card">
-          <img src="/category/juicy-burgers.jpg" alt="Category 3">
+          <img src="/category/juicy-burgers.jpg" alt="Juicy Burgers">
           <div class="category-info">
             <h3>Juicy Burgers</h3>
             <p>Flavor packed in every bite.</p>
           </div>
         </div>
         <div class="category-card">
-          <img src="/category/fresh-salads.jpg" alt="Category 4">
+          <img src="/category/fresh-salads.jpg" alt="Fresh Salads">
           <div class="category-info">
             <h3>Fresh Salads</h3>
             <p>Healthy and refreshing.</p>
           </div>
         </div>
         <div class="category-card">
-          <img src="/category/sweet-desserts.jpg" alt="Category 5">
+          <img src="/category/sweet-desserts.jpg" alt="Sweet Desserts">
           <div class="category-info">
             <h3>Sweet Desserts</h3>
             <p>A perfect ending.</p>
           </div>
         </div>
         <div class="category-card">
-          <img src="/category/refreshing-drinks.jpg" alt="Category 6">
+          <img src="/category/refreshing-drinks.jpg" alt="Refreshing Drinks">
           <div class="category-info">
             <h3>Refreshing Drinks</h3>
             <p>Cool down with our beverages.</p>
@@ -93,6 +402,7 @@
     </div>
   </section>
 
+  <!-- Why Choose Section -->
   <section id="why-choose" class="why-choose-section">
     <div class="container">
       <h2>Why Choose Us?</h2>
@@ -113,6 +423,7 @@
     </div>
   </section>
 
+  <!-- Contact Section -->
   <section id="contact" class="contact-section">
     <div class="container">
       <h2>Contact Us</h2>
@@ -145,7 +456,7 @@
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
               </svg>
-              @love.on.cream.and.chicken
+              &#64;love.on.cream.and.chicken
             </a>
           </div><br>
           <div class="contact-item" style="align-items: flex-start;">
@@ -185,6 +496,8 @@
     </div>
     <div class="quick-links">
       <a (click)="scrollTo('home')">Home</a>
+      <a (click)="scrollTo('our-story')">Our Story</a>
+      <a (click)="scrollTo('our-menu')">Our Menu</a>
       <a (click)="scrollTo('category')">Category</a>
       <a (click)="scrollTo('contact')">Contact</a>
     </div>
